@@ -1,0 +1,690 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PS99 Exclusive Shop</title>
+<link rel="icon" type="image/png" href="https://ps99rap.com/static/assets/thumbnails/Series_2_Legendary_Gift.png">
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial;
+}
+
+body{
+    background:#f4f4f4;
+    color:#111;
+}
+
+.navbar{
+    display:flex;
+    gap:25px;
+}
+
+.navbar a{
+    text-decoration:none;
+    color:#111;
+    font-size:20px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.navbar a:hover{
+    color:#00aaff;
+}
+
+header{
+    width:100%;
+    background:white;
+    padding:15px 40px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    box-shadow:0 2px 10px rgba(0,0,0,0.1);
+    position:sticky;
+    top:0;
+    z-index:100;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+.logo img{
+    width:70px;
+    height:70px;
+    object-fit:contain;
+}
+
+.logo h2{
+    font-size:32px;
+}
+
+/* TITLE */
+
+.title{
+    text-align:center;
+    margin-top:40px;
+    font-size:42px;
+}
+
+/* PETS */
+
+.container{
+    padding:40px;
+    display:grid;
+    grid-template-columns:repeat(6, 1fr);
+    gap:25px;
+}
+
+.titanic-container{
+    padding:40px;
+    display:grid;
+    grid-template-columns:repeat(3, 1fr);
+    gap:25px;
+}
+
+.pet-card{
+    background:white;
+    border-radius:25px;
+    padding:20px;
+    text-align:center;
+    box-shadow:0 5px 20px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.pet-card-small{
+    background:white;
+    border-radius:25px;
+    padding:20px;
+    text-align:center;
+    box-shadow:0 5px 20px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.pet-card-big{
+    background:white;
+    border-radius:25px;
+    padding:20px;
+    text-align:center;
+    box-shadow:0 5px 20px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.pet-card:hover{
+    transform:translateY(-5px);
+}
+
+.pet-card-small:hover{
+    transform:translateY(-5px);
+}
+
+.pet-card-big:hover{
+    transform:translateY(-5px);
+}
+
+.pet-card img{
+    width:100%;
+    border-radius:20px;
+}
+
+.pet-card-small img{
+    width:50%;
+    border-radius:20px;
+}
+
+.pet-card-big img{
+    width:100%;
+    border-radius:20px;
+}
+
+.pet-name{
+    font-size:28px;
+    margin:15px 0;
+    font-weight:bold;
+}
+
+.price{
+    font-size:20px;
+    margin:8px 0;
+}
+
+.checkbox{
+    width:28px;
+    height:28px;
+    margin-top:15px;
+    cursor:pointer;
+}
+
+/* BUTTON */
+
+.calc-btn{
+    display:block;
+    margin:20px auto;
+    padding:18px 50px;
+    border:none;
+    border-radius:18px;
+    background:#00aaff;
+    color:white;
+    font-size:24px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.calc-btn:hover{
+    background:#0088cc;
+}
+
+/* RESULT */
+
+.result{
+    text-align:center;
+    font-size:32px;
+    margin:30px;
+    font-weight:bold;
+}
+
+</style>
+</head>
+<body>
+<header>
+
+<div class="logo">
+
+<p><img src="https://i.postimg.cc/nzQ35GK2/image-removebg-preview-(11).png" alt="logo">
+
+<h2>PS99 Shop</h2></p>
+
+<p><img src="https://media1.tenor.com/m/9_8etfPRCowAAAAC/meme-memes.gif" alt="PAY TO WIN CRINGE TIIIMEEE!!!!"></p>
+
+</div>
+
+<nav class="navbar">
+    <a href="#exclusive">Exclusive</a>
+    <a href="#huge">Huge</a>
+    <a href="#titanic">Titanic</a>
+    <a href="#hoverboards">Hoverboards</a>
+</nav>
+
+</header>
+
+<h1 class="title" id="exclusive">Exclusive Pets</h1>
+
+<div class="container">
+<div class="pet-card-small">
+<img src="https://ps99rap.com/static/assets/thumbnails/Rave_Crab.png">
+<div class="pet-name">Rave Crab</div>
+<div class="price">24M Diamonds</div>
+<input type="checkbox" class="checkbox" data-gems="24000000">
+</div>
+<div class="pet-card-small">
+<img src="https://ps99rap.com/static/assets/thumbnails/Dominus_Astra.png">
+<div class="pet-name">Dominus Astra</div>
+<div class="price">1.2B Diamonds</div>
+<input type="checkbox" class="checkbox" data-gems="1200000000">
+</div>
+
+<div class="pet-card-small">
+<img src="https://ps99rap.com/static/assets/thumbnails/Gargoyle_Dragon.png">
+<div class="pet-name">Gargoyle Dragon</div>
+<div class="price">27M Diamonds</div>
+<input type="checkbox" class="checkbox" data-gems="27000000">
+</div>
+
+<div class="pet-card-small">
+<img src="https://ps99rap.com/static/assets/thumbnails/Storm_Dominus.png">
+<div class="pet-name">Storm Dominus</div>
+<div class="price">11M Diamonds</div>
+<input type="checkbox" class="checkbox" data-gems="11000000">
+</div>
+
+<div class="pet-card-small">
+<img src="https://ps99rap.com/static/assets/thumbnails/Empyrean_Dominus.png">
+<div class="pet-name">Empyrean Dominus</div>
+<div class="price">16M Diamonds</div>
+<input type="checkbox" class="checkbox" data-gems="16000000">
+</div>
+
+<div class="pet-card-small">
+<img src="https://ps99rap.com/static/assets/thumbnails/Pop_Cat.png">
+<div class="pet-name">Pop Cat</div>
+<div class="price">140M Diamonds</div>
+<input type="checkbox" class="checkbox" data-gems="140000000">
+</div>
+
+<div class="pet-card-small">
+<img src="https://ps99rap.com/static/assets/thumbnails/Orca.png">
+<div class="pet-name">Orca</div>
+<div class="price">27M Diamonds</div>
+<input type="checkbox" class="checkbox" data-gems="27000000">
+</div>
+
+<div class="pet-card-small">
+<img src="https://ps99rap.com/static/assets/thumbnails/Super_Cat.png">
+<div class="pet-name">Super Cat</div>
+<div class="price">11M Diamonds</div>
+<input type="checkbox" class="checkbox" data-gems="11000000">
+</div>
+<div class="pet-card-small">
+<img src="https://ps99rap.com/static/assets/thumbnails/Capybara.png">
+<div class="pet-name">Capybara</div>
+<div class="price">27M Diamonds</div>
+<input type="checkbox" class="checkbox" data-gems="27000000">
+</div>
+
+<div class="pet-card-small">
+<img src="https://ps99rap.com/static/assets/thumbnails/Balloon_Dragon.png">
+<div class="pet-name">Balloon Dragon</div>
+<div class="price">12M Diamonds</div>
+<input type="checkbox" class="checkbox" data-gems="12000000">
+</div>
+
+<div class="pet-card-small">
+<img src="https://ps99rap.com/static/assets/thumbnails/Origami_Shark.png">
+<div class="pet-name">Origami Shark</div>
+<div class="price">26M Diamonds</div>
+<input type="checkbox" class="checkbox" data-gems="26000000">
+</div>
+
+<div class="pet-card-small">
+<img src="https://ps99rap.com/static/assets/thumbnails/Origami_Fox.png">
+<div class="pet-name">Origami Fox</div>
+<div class="price">20M Diamonds</div>
+<input type="checkbox" class="checkbox" data-gems="20000000">
+</div>
+
+<div class="pet-card-small">
+<img src="https://ps99rap.com/static/assets/thumbnails/Classic_Dog.png">
+<div class="pet-name">Classic Dog</div>
+<div class="price">11M Diamonds</div>
+<input type="checkbox" class="checkbox" data-gems="11000000">
+</div>
+
+<div class="pet-card-small">
+<img src="https://ps99rap.com/static/assets/thumbnails/Classic_Bunny.png">
+<div class="pet-name">Classic Bunny</div>
+<div class="price">16M Diamonds</div>
+<input type="checkbox" class="checkbox" data-gems="16000000">
+</div>
+
+<div class="pet-card-small">
+<img src="https://ps99rap.com/static/assets/thumbnails/Classic_Dragon.png">
+<div class="pet-name">Classic Dragon</div>
+<div class="price">21M Diamonds</div>
+<input type="checkbox" class="checkbox" data-gems="21000000">
+</div>
+
+<div class="pet-card-small">
+<img src="https://ps99rap.com/static/assets/thumbnails/Anime_Agony.png">
+<div class="pet-name">Anime Agony</div>
+<div class="price">78M Diamonds</div>
+<input type="checkbox" class="checkbox" data-gems="78000000">
+</div>
+
+<div class="pet-card-small">
+<img src="https://ps99rap.com/static/assets/thumbnails/Anime_Monkey.png">
+<div class="pet-name">Anime Monkey</div>
+<div class="price">18M Diamonds</div>
+<input type="checkbox" class="checkbox" data-gems="18000000">
+</div>
+
+<div class="pet-card-small">
+<img src="https://ps99rap.com/static/assets/thumbnails/Matryoshka_Dino.png">
+<div class="pet-name">Matryoshka Dino</div>
+<div class="price">16M Diamonds</div>
+<input type="checkbox" class="checkbox" data-gems="16000000">
+</div>
+
+<div class="pet-card-small">
+<img src="https://ps99rap.com/static/assets/thumbnails/Matryoshka_Capybara.png">
+<div class="pet-name">Matryoshka Capybara</div>
+<div class="price">17M Diamonds</div>
+<input type="checkbox" class="checkbox" data-gems="17000000">
+</div>
+
+<div class="pet-card-small">
+<img src="https://ps99rap.com/static/assets/thumbnails/Hippomelon.png">
+<div class="pet-name">Hippomelon</div>
+<div class="price">50M Diamonds</div>
+<input type="checkbox" class="checkbox" data-gems="50000000">
+</div>
+
+<div class="pet-card-small">
+<img src="https://ps99rap.com/static/assets/thumbnails/Snow_Globe_Hamster.png">
+<div class="pet-name">Snow Globe Hamster</div>
+<div class="price">10M Diamonds</div>
+<input type="checkbox" class="checkbox" data-gems="10000000">
+</div>
+
+<div class="pet-card-small">
+<img src="https://ps99rap.com/static/assets/thumbnails/Banana.png">
+<div class="pet-name">Banana</div>
+<div class="price">11B Diamonds</div>
+<input type="checkbox" class="checkbox" data-gems="11000000000">
+</div>
+
+<div class="pet-card-small">
+<img src="https://ps99rap.com/static/assets/thumbnails/Hot_Dooooog.png">
+<div class="pet-name">Hot Dooooog</div>
+<div class="price">95M Diamonds</div>
+<input type="checkbox" class="checkbox" data-gems="95000000">
+</div>
+
+<div class="pet-card-small">
+<img src="https://ps99rap.com/static/assets/thumbnails/Yellow_Lucky_Block.png">
+<div class="pet-name">Yellow Lucky Block</div>
+<div class="price">13B Diamonds</div>
+<input type="checkbox" class="checkbox" data-gems="13000000000">
+</div>
+
+</div>
+<h1 class="title" id="huge">Huge Pets</h1>
+<div class="container">
+<div class="pet-card">
+<img src="https://ps99rap.com/static/assets/thumbnails/Huge_Cat.png">
+<div class="pet-name">Huge Cat</div>
+<div class="price">17.9B Diamonds</div>
+<input type="checkbox" class="checkbox" data-gems="17900000000">
+</div>
+
+<div class="pet-card">
+<img src="https://ps99rap.com/static/assets/thumbnails/Huge_Dog.png">
+<div class="pet-name">Huge Dog</div>
+<div class="price">920M Diamonds</div>
+<input type="checkbox" class="checkbox" data-gems="920000000">
+</div>
+
+<div class="pet-card">
+<img src="https://ps99rap.com/static/assets/thumbnails/Huge_Dragon.png">
+<div class="pet-name">Huge Dragon</div>
+<div class="price">750M Diamonds</div>
+<input type="checkbox" class="checkbox" data-gems="750000000">
+</div>
+
+<div class="pet-card">
+<img src="https://ps99rap.com/static/assets/thumbnails/Huge_Unicorn.png">
+<div class="pet-name">Huge Unicorn</div>
+<div class="price">280M Diamonds</div>
+<input type="checkbox" class="checkbox" data-gems="280000000">
+</div>
+
+<div class="pet-card">
+<img src="https://ps99rap.com/static/assets/thumbnails/Huge_Axolotl.png">
+<div class="pet-name">Huge Axolotl</div>
+<div class="price">1.9B Diamonds</div>
+<input type="checkbox" class="checkbox" data-gems="1900000000">
+</div>
+
+<div class="pet-card">
+<img src="https://ps99rap.com/static/assets/thumbnails/Orange_Huge_Chroma_Phoenix.png">
+<div class="pet-name">Huge Phoenix</div>
+<div class="price">59M Diamonds</div>
+<input type="checkbox" class="checkbox" data-gems="590000000">
+</div>
+<div class="pet-card">
+<img src="https://media1.tenor.com/m/9_8etfPRCowAAAAC/meme-memes.gif">
+<div class="pet-name">Huge Pop Cat</div>
+<div class="price">3.5B Diamonds</div>
+<input type="checkbox" class="checkbox" data-gems="3500000000">
+</div>
+
+<div class="pet-card">
+<img src="https://ps99rap.com/static/assets/thumbnails/Huge_Chill_Cat.png">
+<div class="pet-name">Huge Chill Cat</div>
+<div class="price">27M Diamonds</div>
+<input type="checkbox" class="checkbox" data-gems="27000000">
+</div>
+
+<div class="pet-card">
+<img src="https://ps99rap.com/static/assets/thumbnails/Huge_Angelus.png">
+<div class="pet-name">Huge Angelus</div>
+<div class="price">11.3B Diamonds</div>
+<input type="checkbox" class="checkbox" data-gems="11300000000">
+</div>
+
+<div class="pet-card">
+<img src="https://ps99rap.com/static/assets/thumbnails/Huge_Alien.png">
+<div class="pet-name">Huge Alien</div>
+<div class="price">39M Diamonds</div>
+<input type="checkbox" class="checkbox" data-gems="39000000">
+</div>
+
+<div class="pet-card">
+<img src="https://ps99rap.com/static/assets/thumbnails/Huge_Dominus_Lucki.png">
+<div class="pet-name">Huge Dominus Lucki</div>
+<div class="price">750M Diamonds</div>
+<input type="checkbox" class="checkbox" data-gems="750000000">
+</div>
+
+<div class="pet-card">
+<img src="https://ps99rap.com/static/assets/thumbnails/Huge_Blue_Lucky_Block.png">
+<div class="pet-name">Huge Blue Lucky Block</div>
+<div class="price">40M Diamonds</div>
+<input type="checkbox" class="checkbox" data-gems="40000000">
+</div>
+</div>
+<h1 class="title" id="titanic">Titanic Pets</h1>
+<div class="titanic-container">
+<div class="pet-card-big">
+<img src="https://ps99rap.com/static/assets/thumbnails/Titanic_Hubert.png">
+<div class="pet-name">Titanic Hubert</div>
+<div class="price">38B Diamonds</div>
+<input type="checkbox" class="checkbox" data-gems="38000000000">
+</div>
+<div class="pet-card-big">
+<img src="https://ps99rap.com/static/assets/thumbnails/Titanic_Banana_Cat.png">
+<div class="pet-name">Titanic Banana Cat</div>
+<div class="price">19B Diamonds</div>
+<input type="checkbox" class="checkbox" data-gems="19000000000">
+</div>
+<div class="pet-card-big">
+<img src="https://ps99rap.com/static/assets/thumbnails/Titanic_Super_Corgi.png">
+<div class="pet-name">Titanic Super Corgi</div>
+<div class="price">16B Diamonds</div>
+<input type="checkbox" class="checkbox" data-gems="16000000000">
+</div>
+<div class="pet-card-big">
+<img src="https://ps99rap.com/static/assets/thumbnails/Titanic_Neon_Agony.png">
+<div class="pet-name">Titanic Neon Agony</div>
+<div class="price">63B Diamonds</div>
+<input type="checkbox" class="checkbox" data-gems="63000000000">
+</div>
+<div class="pet-card-big">
+<img src="https://ps99rap.com/static/assets/thumbnails/Titanic_Hologram_Cat.png">
+<div class="pet-name">Titanic Hologram Cat</div>
+<div class="price">27B Diamonds</div>
+<input type="checkbox" class="checkbox" data-gems="27000000000">
+</div>
+<div class="pet-card-big">
+<img src="https://ps99rap.com/static/assets/thumbnails/Titanic_Capybara.png">
+<div class="pet-name">Titanic Capybara</div>
+<div class="price">22B Diamonds</div>
+<input type="checkbox" class="checkbox" data-gems="22000000000">
+</div>
+</div>
+<h1 class="title" id="hoverboards">Hoverboards</h1>
+<div class="container">
+    
+<div class="pet-card-small">
+<img src="https://ps99rap.com/static/assets/thumbnails/Banana_Hoverboard.png">
+<div class="pet-name">Banana Hoverboard</div>
+<div class="price">120M Diamonds</div>
+<input type="checkbox" class="checkbox" data-gems="120000000">
+</div>
+    
+<div class="pet-card-small">
+<img src="https://ps99rap.com/static/assets/thumbnails/Astra_Hoverboard.png">
+<div class="pet-name">Astra Hoverboard</div>
+<div class="price">31M Diamonds</div>
+<input type="checkbox" class="checkbox" data-gems="31000000">
+</div>
+    
+<div class="pet-card-small">
+<img src="https://ps99rap.com/static/assets/thumbnails/Balloon_Hoverboard.png">
+<div class="pet-name">Balloon Hoverboard</div>
+<div class="price">205M Diamonds</div>
+<input type="checkbox" class="checkbox" data-gems="205000000">
+</div>
+    
+<div class="pet-card-small">
+<img src="https://ps99rap.com/static/assets/thumbnails/Angel_Hoverboard.png">
+<div class="pet-name">Angel Hoverboard</div>
+<div class="price">305M Diamonds</div>
+<input type="checkbox" class="checkbox" data-gems="305000000">
+</div>
+    
+<div class="pet-card-small">
+<img src="https://ps99rap.com/static/assets/thumbnails/Bleebo_The_Alien_Hoverboard.png">
+<div class="pet-name">Bleebo The Alien Hoverboard</div>
+<div class="price">3.4B Diamonds</div>
+<input type="checkbox" class="checkbox" data-gems="3400000000">
+</div>
+    
+<div class="pet-card-small">
+<img src="https://ps99rap.com/static/assets/thumbnails/Aura_Hoverboard.png">
+<div class="pet-name">Aura Hoverboard</div>
+<div class="price">17M Diamonds</div>
+<input type="checkbox" class="checkbox" data-gems="17000000">
+</div>
+    
+<div class="pet-card-small">
+<img src="https://ps99rap.com/static/assets/thumbnails/Doodle_Hoverboard.png">
+<div class="pet-name">Doodle Hoverboard</div>
+<div class="price">2M Diamonds</div>
+<input type="checkbox" class="checkbox" data-gems="2000000">
+</div>
+    
+<div class="pet-card-small">
+<img src="https://ps99rap.com/static/assets/thumbnails/High_Tech_Hoverboard.png">
+<div class="pet-name">High Tech Hoverboard</div>
+<div class="price">92M Diamonds</div>
+<input type="checkbox" class="checkbox" data-gems="92000000">
+</div>
+    
+<div class="pet-card-small">
+<img src="https://ps99rap.com/static/assets/thumbnails/Bee_Hoverboard.png">
+<div class="pet-name">Bee Hoverboard</div>
+<div class="price">950M Diamonds</div>
+<input type="checkbox" class="checkbox" data-gems="950000000">
+</div>
+    
+<div class="pet-card-small">
+<img src="https://ps99rap.com/static/assets/thumbnails/Cat_Hoverboard.png">
+<div class="pet-name">Cat Hoverboard</div>
+<div class="price">1M Diamonds</div>
+<input type="checkbox" class="checkbox" data-gems="1000000">
+</div>
+    
+<div class="pet-card-small">
+<img src="https://ps99rap.com/static/assets/thumbnails/Hotdog_Hoverboard.png">
+<div class="pet-name">Hotdog Hoverboard</div>
+<div class="price">148M Diamonds</div>
+<input type="checkbox" class="checkbox" data-gems="148000000">
+</div>
+    
+<div class="pet-card-small">
+<img src="https://ps99rap.com/static/assets/thumbnails/Blobfish_Hoverboard.png">
+<div class="pet-name">Blobfish Hoverboard</div>
+<div class="price">2.5B Diamonds</div>
+<input type="checkbox" class="checkbox" data-gems="2500000000">
+</div>
+</div>
+
+<h1 class="title">Redeem Code</h1>
+
+<div style="text-align:center; margin:30px;">
+    <input
+        type="text"
+        id="codeInput"
+        placeholder="Enter code"
+        style="padding:12px;font-size:18px;border-radius:10px;border:1px solid #ccc;"
+    >
+
+    <button
+        onclick="redeemCode()"
+        style="padding:12px 20px;border:none;border-radius:10px;background:#00aaff;color:white;cursor:pointer;"
+    >
+        Activate
+    </button>
+
+    <div id="codeResult" style="margin-top:15px;font-size:22px;font-weight:bold;"></div>
+</div>
+
+<button class="calc-btn" onclick="calculateTotal()">
+Count Total Price
+</button>
+
+<div class="result" id="result">
+Cost: 0 Diamonds
+</div>
+
+<script>
+
+const validCodes = [
+    "FREEGEMS",
+    "DIAMONDRAIN",
+    "ROBLOXPS99",
+    "OSTAPINKO67"
+];
+
+let usedCodes = [];
+let discount = 0;
+
+function redeemCode() {
+
+    const code = document.getElementById("codeInput").value.trim().toUpperCase();
+    const result = document.getElementById("codeResult");
+
+    if (!validCodes.includes(code)) {
+        result.innerHTML = "❌ Code is not supported!";
+        result.style.color = "red";
+        return;
+    }
+
+    if (usedCodes.includes(code)) {
+        result.innerHTML = "⚠️ This code has already been used!";
+        result.style.color = "orange";
+        return;
+    }
+
+    usedCodes.push(code);
+    discount += 10000000; // 10M за кожен код
+
+    result.innerHTML =
+        `✅ Code accepted! Discount: ${discount.toLocaleString()} Diamonds`;
+    result.style.color = "green";
+
+    calculateTotal();
+}
+
+function calculateTotal() {
+
+    const checkboxes = document.querySelectorAll(".checkbox");
+
+    let totalGems = 0;
+
+    checkboxes.forEach(box => {
+        if (box.checked) {
+            totalGems += Number(box.dataset.gems);
+        }
+    });
+
+    let finalPrice = totalGems - discount;
+
+    if (finalPrice < 0) {
+        finalPrice = 0;
+    }
+
+    document.getElementById("result").innerHTML =
+        `Cost: ${finalPrice.toLocaleString()} Diamonds <br>
+         Discount: ${discount.toLocaleString()} Diamonds`;
+}
+
+</script>
+
+</body>
+</html>
